@@ -173,7 +173,384 @@ nav button.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:
 
 <script>
 // Paste your Apps Script web app URL (ends in /exec) between the quotes.
-const WEB_APP_URL="https://script.google.com/macros/s/AKfycbya93SCCo8uvshRs4HhjcM3xx1cBTdPERqQHotI156QWN3nKeDFYJEtKvOp_nvYZ0J2/exec";
+const WEB_APP_URL="<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'">
+<script>if(top!==self){document.documentElement.style.display="none";top.location=self.location;}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lnkz Studios</title>
+<meta name="theme-color" content="#1d1808">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lnkz">
+<style>
+:root{--gold:#b8892a;--gold2:#e2bb5a;--ink:#1d1808;--mut:#665b3d;--line:#e2d9bf;--dark:#17130a}
+*{box-sizing:border-box}
+body{margin:0;display:flex;min-height:100vh;color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(135deg,#fbf0cb,#eaf5f0 55%,#efe5f3);background-attachment:fixed}
+aside{width:260px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:20px 14px;color:#f4ecd4;background:linear-gradient(180deg,#2c2311,#14110a)}
+.brand{display:flex;align-items:center;gap:12px;padding:0 6px 18px;border-bottom:1px solid #ffffff22}
+.mark{width:44px;height:44px;border-radius:12px;background:#fff;padding:4px;object-fit:contain}
+.brand b{display:block;font-size:16px}.brand small{opacity:.7}
+nav{margin-top:18px;display:grid;gap:6px}
+nav button{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;color:#ebe1c4;font-weight:600}
+nav button:hover{background:#ffffff14}nav button.on{background:#ffffff26;color:#fff}
+nav button.mgr,nav button.sup{display:none}.isM nav button.mgr{display:flex}.isS nav button.sup{display:flex}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav button:focus-visible,.seg button:focus-visible,.go:focus-visible,.out:focus-visible,.inst:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.who{margin-top:auto;display:flex;align-items:center;gap:10px;padding:14px 6px}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--dark);background:var(--gold2)}
+.out,.inst{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;border-radius:12px;background:#ffffff1c;font-weight:600;margin-bottom:8px}
+main{flex:1;padding:34px 38px;max-width:1200px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h1{margin:0;font:700 34px Georgia,"Times New Roman",serif}
+.sub{margin:6px 0 22px;color:var(--mut)}
+.topr{display:flex;align-items:center;gap:10px}.mout{display:none}
+.pill{padding:8px 16px;border-radius:99px;background:#ffffffb0;font-size:13px;font-weight:600;white-space:nowrap}
+.card{background:#ffffffb8;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid #fff;border-radius:22px;padding:30px 32px;box-shadow:0 8px 30px #3a2d0a14;overflow-x:auto}
+.sec{margin:6px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);font:700 15px Georgia,serif;color:#6b4f12}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;margin-bottom:24px}
+label{display:block;font-size:13.5px;font-weight:600;color:#4a4128}label i{color:#c0392b;font-style:normal;margin-left:3px}
+label>input,label>select,label>textarea,label>.seg,label>.pw{margin-top:7px}
+.pw{position:relative}.pw input{padding-right:50px}
+.eye{all:unset;cursor:pointer;position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;display:grid;place-items:center;border-radius:10px;color:var(--mut)}.eye:hover{background:#0000000d}.eye:focus-visible{outline:2px solid var(--gold2)}.eye .off{display:none}.eye.on .off{display:block}.eye.on .open{display:none}
+input,select,textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold2);border-color:var(--gold)}
+input[readonly]{background:#f6f1df;font-weight:700}
+.span{grid-column:1/-1}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.seg button{cursor:pointer;padding:13px;border-radius:12px;border:1px solid var(--line);background:#ffffffd9;font:inherit;font-weight:600}
+.seg button.on[data-s=Paid]{background:#1c8a4e;color:#fff;border-color:#1c8a4e}
+.seg button.on[data-s=Partial]{background:#c98a14;color:#fff;border-color:#c98a14}
+.seg button.on[data-s=Pending]{background:#b4392d;color:#fff;border-color:#b4392d}
+.go{all:unset;cursor:pointer;display:block;text-align:center;margin-top:22px;padding:15px;border-radius:12px;font-weight:700;font-size:16px;color:var(--dark);background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.go:hover{filter:brightness(1.05)}.go:disabled{opacity:.6;cursor:wait}
+.view{display:none}.view.on{display:block}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mut);font-weight:700}td.r,th.r{text-align:right}
+.tag{padding:3px 11px;border-radius:99px;font-size:12px;font-weight:700;color:#fff}
+.Paid{background:#1c8a4e}.Partial{background:#c98a14}.Pending{background:#b4392d}.Void{background:#6b6b6b}
+.lnk{all:unset;cursor:pointer;color:#8a6410;font-weight:700}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}
+.sum div{padding:18px 20px;border-radius:18px;background:#ffffffb8;border:1px solid #fff;box-shadow:0 6px 20px #3a2d0a10}
+.sum b{display:block;font:700 24px Georgia,serif}.sum span{color:var(--mut);font-size:13px;font-weight:600}
+.empty{padding:28px;text-align:center;color:var(--mut)}
+#toast{position:fixed;bottom:22px;right:22px;padding:14px 18px;border-radius:12px;background:var(--dark);color:#fff;font-weight:600;opacity:0;transform:translateY(8px);transition:.25s;pointer-events:none;z-index:9}
+#toast.on{opacity:1;transform:none}
+#login{position:fixed;inset:0;z-index:5;display:grid;place-items:center;padding:14px;background:linear-gradient(135deg,#fbf0cb,#eaf5f0 55%,#efe5f3)}#login .card{width:min(400px,100%);text-align:center}#login label{text-align:left}
+.err{min-height:22px;color:#b4392d;font-size:14px;font-weight:600}
+.modal{position:fixed;inset:0;z-index:4;display:none;place-items:center;background:#1d180877;overflow:auto;padding:14px}.modal.on{display:grid}.modal .card{width:min(460px,100%);text-align:center}
+.wa{display:block;margin-top:16px;padding:14px;border-radius:12px;font-weight:700;color:#fff;background:#1c8a4e;text-decoration:none}
+@media(max-width:1100px){aside{width:220px}main{padding:28px 24px}.sum{grid-template-columns:1fr 1fr}}
+.burger,#scrim{display:none}
+@media(max-width:820px){
+ body{display:block}
+ aside{position:fixed;top:0;bottom:0;left:0;width:min(290px,84vw);height:100%;z-index:8;transform:translateX(-102%);transition:transform .25s;overflow-y:auto}
+ body.menu-open aside{transform:none}
+ body.menu-open #scrim{display:block;position:fixed;inset:0;background:#0007;z-index:7}
+ main{padding:16px 14px}h1{font-size:26px}
+ .top{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px}.top .sub{margin-bottom:12px}
+ .burger,.mout{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;border:1px solid var(--line);background:#ffffffd9;color:var(--ink);cursor:pointer}
+ .pill{display:none}
+ .grid,.sum{grid-template-columns:1fr}.card{padding:22px 16px}table{min-width:520px}#toast{left:14px;right:14px}
+}
+@media(prefers-reduced-motion:reduce){aside{transition:none}}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+.pkginfo{padding:14px 16px;border-radius:14px;background:#fff6dc;border:1px solid #ecd9a0;font-size:14.5px}.pkginfo ul{margin:8px 0 0;padding-left:20px}
+.sum div{color:#fff;border:0;position:relative;overflow:hidden;box-shadow:0 8px 20px #0000002e}
+.sum div:nth-child(1){background:#0f8a6d}.sum div:nth-child(2){background:#e9a825;color:#2a1d00}.sum div:nth-child(3){background:#2f8fb8}.sum div:nth-child(4){background:#6c3a7a}.sum div:nth-child(5){background:#d9730d}.sum div:nth-child(6){background:#c0392b}
+.sum span{color:inherit;opacity:.92}
+.sum svg{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:54px;height:54px;opacity:.28;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card{border-top:5px solid var(--gold)}.sec{border-left:5px solid var(--gold);padding-left:10px}th{background:#fff3cf}
+nav button.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1d1808}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.bar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.go.sm{display:inline-block;margin:0;padding:12px 22px;font-size:15px}.go.alt{background:#fff;border:1px solid var(--line)}.go.red{background:#b4392d;color:#fff}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}.row small{display:block;color:var(--mut);font-weight:400}
+.swc{appearance:none;-webkit-appearance:none;width:46px;height:26px;padding:0;margin:0;border:0;border-radius:99px;background:#c9c2ab;position:relative;cursor:pointer;flex:none}
+.swc::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}.swc:checked{background:#1c8a4e}.swc:checked::after{left:23px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="login"><div class="card"><img src="logo.png" alt="" style="width:84px;height:84px;margin-bottom:6px"><h1 style="font-size:28px" id="lbn">Lnkz Studios</h1><p class="sub">Staff login</p><div class="grid" style="grid-template-columns:1fr"><label>Username<input id="lu" autocomplete="username"></label><label>Password<div class="pw"><input id="lp" type="password" autocomplete="current-password"><button type="button" class="eye" data-for="lp" aria-label="Show password"><svg class="ic open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><svg class="ic off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.6 6.6C3.7 8.5 2 12 2 12s3.6 7 10 7a10 10 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></div></label></div><div class="err" id="err" role="alert"></div><button class="go" id="lgo">Log in</button></div></div>
+<aside>
+  <div class="brand"><img class="mark" src="logo.png" alt="Lnkz Studios"><div><b id="bn">Lnkz Studios</b><small class="role">Staff</small></div></div>
+  <nav>
+    <button data-v="over" data-f="f_overview" class="mgr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Overview</span></button>
+    <button data-v="exp" data-f="f_expenses" class="mgr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg><span>Expenses</span></button>
+    <button data-v="pkg" data-f="f_packages" class="mgr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8Z"/><path d="M7 7h.01"/></svg><span>Packages</span></button>
+    <button data-v="staff" data-f="f_staff" class="mgr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span>Staff</span></button>
+    <button data-v="set" class="sup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg><span>Control</span></button>
+    <button data-v="new" data-f="f_new" class="on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg><span>New booking</span></button>
+    <button data-v="edit" data-f="f_edit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>Edit booking</span></button>
+    <button data-v="daily" data-f="f_daily"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Daily bookings</span></button>
+    <button data-v="req" data-f="f_requests"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.5-6.9A2 2 0 0 0 16.7 4H7.3a2 2 0 0 0-1.8 1.1Z"/></svg><span>Requests</span></button>
+  </nav>
+  <div class="who"><div class="av" id="av">?</div><div><b id="who">Staff</b><br><small class="role">Staff</small></div></div>
+  <button class="inst" id="inst" style="display:none"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Install app</button>
+  <button class="out"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg> Log out</button>
+</aside>
+
+<main>
+  <div class="top"><button class="burger" id="burger" aria-label="Open menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div><h1 id="title">New booking</h1><p class="sub" id="sub">Record a client who has just booked.</p></div>
+    <div class="topr"><div class="pill" id="today"></div><button class="mout" aria-label="Log out"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></button></div>
+  </div>
+
+  <section class="view" id="v-over"><div class="sum" id="ovSum"></div><div class="card"><div class="sec">Bookings this month, by staff</div><div id="ovStaff"></div></div></section>
+  <section class="view" id="v-exp"><div class="card" style="margin-bottom:18px"><div class="sec">Add an expense</div><div class="grid"><label>Date<input id="xd" type="date"></label><label>Category<select id="xc"></select></label><label>Description<input id="xe" placeholder="e.g. Memory cards"></label><label>Amount (GHS) <i>*</i><input id="xa" type="number" min="0" step="0.01"></label><label>Paid by<select id="xp"></select></label></div><button class="go" id="xs">Add expense</button></div><div class="card" id="xl"></div></section>
+  <section class="view card" id="v-req"><div id="reqList"></div></section>
+  <section class="view" id="v-pkg"><div class="card" style="margin-bottom:22px"><div class="sec" id="pkTitle">Add a package</div><div class="grid"><label>Package name <i>*</i><input id="pn" placeholder="e.g. Graduation shoot"></label><label>Price (GHS) <i>*</i><input id="pp" type="number" min="0" step="0.01"></label><label>Priced per photo?<select id="pq"><option value="No">No, fixed price</option><option value="Yes">Yes, price x number of photos</option></select></label><label>Duration<input id="pdu" placeholder="e.g. 60 minutes"></label><label class="span">What it includes<textarea id="pd" rows="3" placeholder="Separate items with a semicolon, e.g. 2 outfits; 8 softcopies; High end retouch"></textarea></label></div><button class="go" id="ps">Save package</button><p style="text-align:center;margin:12px 0 0"><button class="lnk" id="pc" style="display:none">Cancel editing</button></p></div><div class="card" id="pl"></div></section>
+  <section class="view" id="v-set"><div id="ctl"></div></section>
+  <section class="view" id="v-staff"><div class="card" style="margin-bottom:18px"><div class="sec">Create a staff account</div><div class="grid"><label>Full name<input id="sn"></label><label>Username<input id="su" autocapitalize="none"></label><label>Password (8+ characters)<div class="pw"><input id="sp" type="password" autocomplete="new-password" placeholder="Letters, numbers, symbols"><button type="button" class="eye" data-for="sp" aria-label="Show password"><svg class="ic open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><svg class="ic off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.6 6.6C3.7 8.5 2 12 2 12s3.6 7 10 7a10 10 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></div></label><label>Role<select id="sr"><option>Staff</option><option>Manager</option></select></label></div><button class="go" id="ss">Create account</button></div><div class="card" id="sl"></div></section>
+
+  <section class="view on card" id="v-new">
+    <div class="sec">Client</div>
+    <div class="grid">
+      <label>Client name <i>*</i><input id="name" placeholder="e.g. Madam Azuriya"></label>
+      <label>Phone number <i>*</i><input id="phone" inputmode="tel" placeholder="e.g. 0241234567"></label>
+    </div>
+    <div class="sec">Booking</div>
+    <div class="grid">
+      <label>Package <i>*</i><select id="pkg"></select></label>
+      <div class="span pkginfo" id="pkgNote" style="display:none"></div>
+      <label id="customBox" style="display:none">Package name <i>*</i><input id="cname" placeholder="e.g. Graduation shoot"></label>
+      <label id="qtyBox" style="display:none">Number of photos<input id="qty" type="number" min="1" value="1"></label>
+      <label>Booking date<input id="date" type="date"></label>
+      <label>Amount (GHS)<input id="amount" readonly value="0.00"></label>
+    </div>
+    <div class="sec">Payment</div>
+    <div class="grid">
+      <label>Payment method<select id="method"><option>Cash</option><option>Mobile Money</option><option>Bank Transfer</option><option>Card</option></select></label>
+      <label id="paidBox" style="display:none">Amount paid now (GHS)<input id="paid" type="number" min="0" step="0.01" value="0"></label>
+      <div class="span"><label>Payment status<div class="seg" id="seg"><button type="button" data-s="Paid" class="on">Paid</button><button type="button" data-s="Partial">Partial</button><button type="button" data-s="Pending">Pending</button></div></label></div>
+      <label class="span">Notes<textarea id="notes" rows="2" placeholder="Shoot location, time, special requests"></textarea></label>
+    </div>
+    <button class="go" id="save">Save booking</button>
+  </section>
+
+  <section class="view card" id="v-edit">
+    <label>Find a booking<input id="q" placeholder="Search by name or receipt number"></label>
+    <div id="editList" style="margin-top:14px"></div>
+  </section>
+
+  <section class="view" id="v-daily">
+    <div class="sum"><div><b id="sCount">0</b><span>Bookings today</span></div><div><b id="sPaid">GHS 0.00</b><span>Collected today</span></div><div><b id="sBal">GHS 0.00</b><span>Still owed</span></div></div>
+    <div class="card" id="dailyList"></div>
+  </section>
+</main>
+<div class="modal" id="rcpt"><div class="card"><h1 style="font-size:24px">Receipt</h1><p class="sub" id="rtitle"></p><div id="rbody"></div><p style="margin:18px 0 0"><button class="lnk" id="rclose">Close</button></p></div></div>
+<div id="scrim"></div>
+<div id="toast" role="status"></div>
+
+<script>
+// Paste your Apps Script web app URL (ends in /exec) between the quotes.
+const WEB_APP_URL="PASTE_YOUR_WEB_APP_URL_HERE";
+const $=id=>document.getElementById(id),iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10),money=n=>"GHS "+Number(n).toLocaleString("en",{minimumFractionDigits:2,maximumFractionDigits:2});
+let PACKAGES=[],bookings=[],status="Paid",editing=null,token="",busy=false;
+const todayISO=iso(new Date());
+
+let CFG={},ci=0;
+const ICN=['<svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>','<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>','<svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>','<svg viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2Z"/><path d="M9 8h6M9 12h6"/></svg>','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>','<svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>'];
+const bullets=t=>{const a=String(t||"").split(";").map(x=>x.trim()).filter(Boolean);return a.length>1?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:(t?`<div>${esc(t)}</div>`:"");};
+function lighten(h,f){const n=parseInt(h.slice(1),16),m=c=>Math.round(c+(255-c)*f).toString(16).padStart(2,"0");return "#"+m(n>>16)+m(n>>8&255)+m(n&255);}
+function applyBrand(){const c=/^#[0-9a-f]{6}$/i.test(CFG.brandColor||"")?CFG.brandColor:"#b8892a",n=CFG.businessName||"Lnkz Studios";
+ document.documentElement.style.setProperty("--gold",c);document.documentElement.style.setProperty("--gold2",lighten(c,.35));
+ $("bn").textContent=n;$("lbn").textContent=n;document.title=n;}
+function applyConfig(role){applyBrand();const sup=role==="Super Admin";
+ document.querySelectorAll("nav button[data-f]").forEach(b=>{b.style.display=(sup||CFG[b.dataset.f]==="1")?"":"none";});}
+async function call(action,data,useToken){
+ const body=Object.assign({action},data||{});if(useToken!==false)body.token=token;
+ const j=await(await fetch(WEB_APP_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)})).json();
+ if(j.error==="maintenance"){logout("The system is under maintenance. Please try again later.");throw new Error("auth");}
+ if(j.error==="auth"){logout("Your session expired. Please log in again.");throw new Error("auth");}
+ if(j.error)throw new Error(j.error);return j;}
+function logout(msg){document.body.classList.remove("isM","isS");token="";bookings=[];editing=null;$("login").style.display="grid";$("err").textContent=msg||"";}
+async function login(){const b=$("lgo");b.disabled=true;$("err").textContent="";
+ try{const r=await call("login",{username:$("lu").value.trim(),pin:$("lp").value.trim()},false);
+  token=r.token;const ROLE=r.role||"Staff";const mg=ROLE==="Manager"||ROLE==="Super Admin";document.body.classList.toggle("isM",mg);document.body.classList.toggle("isS",ROLE==="Super Admin");$("sr").innerHTML=(ROLE==="Super Admin"?["Staff","Manager","Super Admin"]:["Staff"]).map(x=>`<option>${x}</option>`).join("");CFG=r.config||CFG;applyConfig(ROLE);document.querySelectorAll(".role").forEach(x=>x.textContent=ROLE);$("who").textContent=r.name;$("av").textContent=r.name[0].toUpperCase();
+  PACKAGES=await call("packages");bookings=await call("bookings");
+  buildPkgs();$("login").style.display="none";$("lp").value="";{const first=[...document.querySelectorAll("nav button")].find(b=>getComputedStyle(b).display!=="none");show(first?first.dataset.v:"new");};
+ }catch(e){if(e.message!=="auth")$("err").textContent=e.message==="Failed to fetch"?"Can't reach the server. Check your internet and the web app URL.":e.message;}
+ b.disabled=false;}
+$("lgo").onclick=login;$("lp").onkeydown=e=>{if(e.key==="Enter")login();};
+document.querySelector(".out").onclick=()=>logout();document.querySelector(".mout").onclick=()=>logout();
+document.querySelectorAll(".eye").forEach(b=>b.onclick=()=>{const i=$(b.dataset.for),show=i.type==="password";i.type=show?"text":"password";b.classList.toggle("on",show);b.setAttribute("aria-label",show?"Hide password":"Show password");});
+const closeMenu=()=>document.body.classList.remove("menu-open");
+$("burger").onclick=()=>document.body.classList.toggle("menu-open");$("scrim").onclick=closeMenu;
+document.querySelectorAll("nav button,.out,.inst").forEach(b=>b.addEventListener("click",closeMenu));
+
+$("today").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+fetch(WEB_APP_URL+"?action=publicInfo").then(r=>r.json()).then(j=>{CFG=Object.assign(CFG,j.settings||{});applyBrand();}).catch(()=>{});
+$("date").value=todayISO;
+function buildPkgs(){$("pkg").innerHTML=PACKAGES.map((p,i)=>`<option value="${i}">${esc(p.name)} (${money(p.price)}${p.per?" per photo":""})</option>`).join("")+'<option value="custom">Other (type my own)</option>';calc();}
+
+const titles={set:["Control","Switch features on and off, set the rules and review activity."],req:["Booking requests","Clients who asked for a session through your link."],pkg:["Packages","Set what each package is called and what it costs."],over:["Overview","How the business is doing right now."],exp:["Expenses","Record what the business spends."],staff:["Staff","Create accounts and see who is on the team."],new:["New booking","Record a client who has just booked."],edit:["Edit booking","Find a booking and update its details or payment."],daily:["Daily bookings","Everything booked today and what has been paid."]};
+function show(v){document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
+ document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+ $("title").textContent=v==="new"&&editing!==null?"Edit booking":titles[v][0];$("sub").textContent=titles[v][1];
+ if(v==="edit")renderEdit();if(v==="daily")renderDaily();if(v==="over")loadOver();if(v==="exp")loadExp();if(v==="staff")loadStaff();if(v==="pkg")loadPkg();if(v==="req")loadReq();if(v==="set")loadSet();}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{if(b.dataset.v!=="new")editing=null;else if(editing!==null){editing=null;reset();}$("save").textContent="Save booking";show(b.dataset.v)});
+
+function calc(){const custom=$("pkg").value==="custom",p=custom?{per:false}:PACKAGES[$("pkg").value];
+ if(!custom&&!p)return 0;
+ const has=!custom&&(p.desc||p.duration);$("pkgNote").style.display=has?"block":"none";$("pkgNote").innerHTML=has?`<b>What it includes</b>${p.duration?" · "+esc(p.duration):""}${bullets(p.desc)}`:"";
+ $("customBox").style.display=custom?"grid":"none";$("amount").readOnly=!custom;$("qtyBox").style.display=p.per?"grid":"none";
+ let a;if(custom)a=+$("amount").value||0;else{a=p.per?p.price*Math.max(1,+$("qty").value||1):p.price;$("amount").value=a.toFixed(2);}
+ $("paidBox").style.display=status==="Partial"?"grid":"none";return a;}
+$("pkg").oninput=()=>{if($("pkg").value==="custom")$("amount").value="";calc();};
+$("qty").oninput=calc;
+$("seg").onclick=e=>{const b=e.target.closest("button");if(!b)return;status=b.dataset.s;
+ document.querySelectorAll("#seg button").forEach(x=>x.classList.toggle("on",x===b));calc();};
+function reset(){["name","phone","notes","cname"].forEach(i=>$(i).value="");$("qty").value=1;$("pkg").value=0;$("paid").value=0;$("date").value=todayISO;
+ status="Paid";document.querySelectorAll("#seg button").forEach(x=>x.classList.toggle("on",x.dataset.s==="Paid"));calc();}
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2800);}
+
+$("save").onclick=async()=>{
+ if(busy)return;
+ if(!$("name").value.trim()||!$("phone").value.trim())return toast("Enter the client's name and phone number.");
+ if(!$("date").value)return toast("Pick the booking date.");
+ const custom=$("pkg").value==="custom",p=custom?{name:$("cname").value.trim(),per:false}:PACKAGES[$("pkg").value],amount=calc();
+ if(custom&&!p.name)return toast("Enter a name for the package.");
+ if(custom&&amount<=0)return toast("Enter the amount for this package.");
+ const paid=status==="Paid"?amount:status==="Partial"?Math.min(amount,+$("paid").value||0):0;
+ if(status==="Partial"&&paid<=0)return toast("Enter the amount paid so far.");
+ const rec={no:editing!==null?bookings[editing].no:"",date:$("date").value,name:$("name").value.trim(),phone:$("phone").value.trim(),pkg:p.name,custom,
+  qty:p.per?+$("qty").value||1:1,amount,paid,method:$("method").value,status,notes:$("notes").value.trim()};
+ busy=true;$("save").disabled=true;$("save").textContent="Saving...";
+ try{const r=await call("save",{payload:rec});bookings=await call("bookings");
+  if(pendingReq){try{await call("requestUpdate",{payload:{id:pendingReq,status:"Booked",no:r.no}});}catch(_){}pendingReq=null;}
+  toast((editing!==null?"Updated ":"Saved ")+r.no);editing=null;reset();show("daily");openReceipt(r.no);}
+ catch(e){if(e.message!=="auth")toast(e.message==="Failed to fetch"?"No connection. Nothing was saved, try again.":e.message);}
+ busy=false;$("save").disabled=false;$("save").textContent=editing!==null?"Update booking":"Save booking";};
+
+const esc=t=>String(t==null?"":t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const waNo=p=>{let d=String(p).replace(/\D/g,"");return d[0]==="0"?"233"+d.slice(1):d;};
+let REQS=[],pendingReq=null;
+const fail=e=>{if(e.message!=="auth")toast(e.message==="Failed to fetch"?"No connection. Try again.":e.message);};
+async function loadReq(){try{REQS=await call("requests");
+ $("reqList").innerHTML=REQS.length?`<table><tr><th>Request</th><th>Client</th><th>Package</th><th>Wants</th><th>Status</th><th></th></tr>${REQS.map((q,i)=>`<tr><td>${esc(q.id)}</td><td>${esc(q.name)}<br><small>${esc(q.phone)}</small></td><td>${esc(q.pkg)}</td><td>${esc(q.date)}${q.time?" "+esc(q.time):""}${q.notes?`<br><small>${esc(q.notes)}</small>`:""}</td><td><span class="tag ${q.status==="New"?"Pending":q.status==="Booked"?"Paid":"Void"}">${esc(q.status)}</span></td><td class="r">${q.status==="New"?`<button class="lnk" onclick="bookReq(${i})">Book it</button> · <button class="lnk" onclick="declineReq(${i})">Decline</button> · `:""}<a class="lnk" target="_blank" rel="noopener" href="https://wa.me/${waNo(q.phone)}">Message</a></td></tr>`).join("")}</table>`:'<div class="empty">No requests yet. Share your booking link to start receiving them.</div>';}catch(e){fail(e)}}
+function bookReq(i){const q=REQS[i];editing=null;reset();pendingReq=q.id;show("new");$("title").textContent="Book request";$("sub").textContent=q.id+" · "+q.name;
+ $("name").value=q.name;$("phone").value=q.phone;$("date").value=q.date||todayISO;
+ const ix=PACKAGES.findIndex(p=>p.name===q.pkg);$("pkg").value=ix<0?"custom":ix;$("cname").value=ix<0&&q.pkg!=="Not sure"?q.pkg:"";if(ix<0)$("amount").value="";
+ $("notes").value=[q.time?"Preferred time "+q.time:"",q.notes].filter(Boolean).join(" | ");calc();}
+async function declineReq(i){const q=REQS[i];if(!confirm("Decline the request from "+q.name+"?"))return;
+ try{await call("requestUpdate",{payload:{id:q.id,status:"Declined"}});toast("Request declined");loadReq();}catch(e){fail(e)}}
+document.querySelector('nav button[data-v="new"]').addEventListener("click",()=>{pendingReq=null;});
+async function setRole(u){const r=prompt("New role for "+u+": Staff, Manager or Super Admin");if(!r)return;
+ try{await call("staffAdmin",{payload:{op:"role",username:u,role:r.trim()}});toast("Role updated. It applies the next time they log in.");loadStaff();}catch(e){fail(e)}}
+async function rmStaff(u){if(!confirm("Remove "+u+"? They will no longer be able to log in."))return;
+ try{await call("staffAdmin",{payload:{op:"remove",username:u}});toast("Account removed");loadStaff();}catch(e){fail(e)}}
+const TG=[
+ ["Staff screens",[["f_new","New booking","Staff can record new bookings."],["f_edit","Edit booking","Staff can find and correct bookings."],["f_daily","Daily bookings","Staff can see today's list and print receipts."],["f_requests","Booking requests","Staff can see and act on client requests."]]],
+ ["Manager features",[["f_overview","Overview","Daily, weekly and monthly summary."],["f_expenses","Expenses","Adding and reviewing expenses."],["f_packages","Packages","Editing packages, prices and descriptions."],["f_staff","Staff accounts","Creating accounts and resetting passwords."],["f_void","Void bookings","Cancelling a booking with a reason."]]]];
+const sw=(k,l,d,on)=>`<label class="row"><span><b>${l}</b><small>${d}</small></span><input class="swc" type="checkbox" data-k="${k}"${on?" checked":""}></label>`;
+async function loadSet(){try{const c=await call("getSettings"),a=await call("activity"),s=c.settings,st=c.stats;
+ const stat=(n,v)=>`<div><b>${v}</b><span>${n}</span></div>`,fld=(k,l,t)=>`<label>${l}<input data-k="${k}" ${t||""} value="${esc(s[k])}"></label>`,area=(k,l,n)=>`<label>${l}<textarea data-k="${k}" rows="${n}">${esc(s[k])}</textarea></label>`;
+ $("ctl").innerHTML=`<div class="sum">${stat("Staff accounts",st.staff)}${stat("Managers and admins",st.admins)}${stat("Bookings recorded",st.bookings)}${stat("Requests waiting",st.requests)}</div>
+ <div class="bar"><button class="go sm" id="ctSave">Save settings</button><button class="go sm alt" id="ctDiscard">Discard changes</button><button class="go sm red" id="ctOut">Sign everyone else out</button></div>
+ <div class="two"><div class="card"><div class="sec">Business</div>${fld("businessName","Business name")}<label>Brand colour<input data-k="brandColor" type="color" value="${esc(s.brandColor)}" style="height:48px;padding:4px"></label>${fld("phone","Phone")}${fld("whatsapp","WhatsApp number")}${fld("location","Location")}${fld("extras","Extras line (add-ons and prices)")}${area("welcome","Welcome message on the client page",3)}${area("paymentInfo","Payment details shown after a client books",3)}</div>
+ <div><div class="card" style="margin-bottom:18px"><div class="sec">System</div>${sw("maintenance","Maintenance mode","Only the Super Admin can sign in while this is on.",s.maintenance==="1")}${fld("sessionHours","Stay signed in for (hours, 1 to 6)",'type="number" min="1" max="6"')}${fld("editDays","Staff edit window (days, 0 = no limit)",'type="number" min="0" max="365"')}${fld("staffViewDays","Staff can see bookings from the last (days, 0 = all)",'type="number" min="0" max="365"')}</div>
+ ${TG.map(g=>`<div class="card" style="margin-bottom:18px"><div class="sec">${g[0]}</div>${g[1].map(t=>sw(t[0],t[1],t[2],s[t[0]]==="1")).join("")}</div>`).join("")}</div></div>
+ <div class="card" style="margin-top:18px"><div class="sec">Activity log</div>${a.length?`<table><tr><th>When</th><th>Who</th><th>What</th><th>Details</th></tr>${a.map(x=>`<tr><td>${esc(x.when)}</td><td>${esc(x.who)}</td><td><b>${esc(x.what)}</b></td><td>${esc(x.details)}</td></tr>`).join("")}</table>`:'<div class="empty">No activity yet.</div>'}</div>`;
+ $("ctSave").onclick=saveCtl;$("ctDiscard").onclick=loadSet;$("ctOut").onclick=signOutAll;}catch(e){fail(e)}}
+async function saveCtl(){if(busy)return;busy=true;$("ctSave").disabled=true;const p={};
+ document.querySelectorAll("#ctl [data-k]").forEach(i=>{p[i.dataset.k]=i.type==="checkbox"?(i.checked?"1":"0"):i.value;});
+ try{await call("saveSettings",{payload:p});CFG=(await call("getSettings")).settings;applyConfig("Super Admin");toast("Settings saved");loadSet();}catch(e){fail(e)}
+ busy=false;}
+async function signOutAll(){if(!confirm("Sign out everyone else? They will need to log in again."))return;try{await call("signOutAll");toast("Everyone else has been signed out");loadSet();}catch(e){fail(e)}}
+async function loadOver(){try{ci=0;const o=await call("overview"),c=(n,v)=>`<div><b>${v}</b><span>${n}</span>${ICN[ci++%6]}</div>`;
+ $("ovSum").innerHTML=c("Collected today",money(o.income.day))+c("Collected this week",money(o.income.week))+c("Collected this month",money(o.income.month))+c("Spent this month",money(o.expenses.month))+c("Net this month",money(o.income.month-o.expenses.month))+c("Still owed by clients",money(o.owed));
+ const k=Object.keys(o.byStaff);$("ovStaff").innerHTML=k.length?`<table><tr><th>Staff</th><th class="r">Bookings</th></tr>${k.map(n=>`<tr><td>${esc(n)}</td><td class="r">${o.byStaff[n]}</td></tr>`).join("")}</table>`:'<div class="empty">No bookings this month yet.</div>';}catch(e){fail(e)}}
+const XC=["Equipment & Gear","Studio Rent","Transport","Marketing & Ads","Utilities","Editing Software/Subscriptions","Staff/Assistant Pay","Miscellaneous"],XP=["Cash","Mobile Money","Bank Transfer","Card"];
+$("xc").innerHTML=XC.map(x=>`<option>${x}</option>`).join("");$("xp").innerHTML=XP.map(x=>`<option>${x}</option>`).join("");$("xd").value=todayISO;
+async function loadExp(){try{const l=await call("expenses"),t=l.reduce((a,x)=>a+x.amount,0);
+ $("xl").innerHTML=l.length?`<table><tr><th>Date</th><th>Category</th><th>Description</th><th class="r">Amount</th><th>Recorded by</th></tr>${l.map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.category)}</td><td>${esc(x.description)}</td><td class="r">${money(x.amount)}</td><td>${esc(x.by)}</td></tr>`).join("")}</table><p class="sub" style="margin:12px 0 0">Total shown: <b>${money(t)}</b></p>`:'<div class="empty">No expenses recorded yet.</div>';}catch(e){fail(e)}}
+$("xs").onclick=async()=>{if(busy)return;busy=true;$("xs").disabled=true;
+ try{await call("addExpense",{payload:{date:$("xd").value,category:$("xc").value,description:$("xe").value.trim(),amount:+$("xa").value,paidBy:$("xp").value}});toast("Expense added");$("xe").value="";$("xa").value="";loadExp();}catch(e){fail(e)}
+ busy=false;$("xs").disabled=false;};
+async function loadStaff(){try{const l=await call("staff");
+ $("sl").innerHTML=`<table><tr><th>Name</th><th>Username</th><th>Role</th><th></th></tr>${l.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.username)}</td><td>${esc(x.role)}</td><td class="r"><button class="lnk" onclick="resetPin('${x.username}')">Reset password</button>${document.body.classList.contains("isS")?` · <button class="lnk" onclick="setRole('${x.username}')">Role</button> · <button class="lnk" onclick="rmStaff('${x.username}')">Remove</button>`:""}</td></tr>`).join("")}</table>`;}catch(e){fail(e)}}
+$("ss").onclick=async()=>{if(busy)return;busy=true;$("ss").disabled=true;
+ try{await call("createStaff",{payload:{name:$("sn").value.trim(),username:$("su").value.trim(),pin:$("sp").value.trim(),role:$("sr").value}});toast("Account created");["sn","su","sp"].forEach(i=>$(i).value="");loadStaff();}catch(e){fail(e)}
+ busy=false;$("ss").disabled=false;};
+async function resetPin(u){const pin=prompt("New password for "+u+" (at least 8 characters, symbols allowed)");if(!pin)return;try{await call("resetPin",{payload:{username:u,pin:pin.trim()}});toast("Password changed");}catch(e){fail(e)}}
+async function voidBk(no){const b=bookings.find(x=>x.no===no);if(!b)return;
+ const reason=prompt("Why is "+no+" ("+b.name+") being voided? This cannot be undone.");if(!reason||!reason.trim())return;
+ const refund=b.paid>0?confirm("Did you refund the "+money(b.paid)+" this client paid?\nOK = record the refund (income goes down).\nCancel = keep the money as income."):false;
+ try{await call("void",{payload:{no,reason:reason.trim(),refund}});bookings=await call("bookings");toast(no+" voided");renderEdit();}catch(e){fail(e)}}
+let pkRow=null;
+function pkReset(){pkRow=null;$("pn").value="";$("pp").value="";$("pq").value="No";$("pdu").value="";$("pd").value="";$("pkTitle").textContent="Add a package";$("pc").style.display="none";}
+async function loadPkg(){try{PACKAGES=await call("packages");buildPkgs();
+ $("pl").innerHTML=PACKAGES.length?`<table><tr><th>Package</th><th class="r">Price</th><th>Pricing</th><th></th></tr>${PACKAGES.map((p,i)=>`<tr><td>${esc(p.name)}</td><td class="r">${money(p.price)}</td><td>${p.per?"Per photo":"Fixed"}${p.duration?" · "+esc(p.duration):""}</td><td class="r"><button class="lnk" onclick="editPkg(${i})">Edit</button> · <button class="lnk" onclick="delPkg(${i})">Remove</button></td></tr>`).join("")}</table>`:'<div class="empty">No packages yet. Add one above.</div>';}catch(e){fail(e)}}
+function editPkg(i){const p=PACKAGES[i];pkRow=p.row;$("pn").value=p.name;$("pp").value=p.price;$("pq").value=p.per?"Yes":"No";$("pdu").value=p.duration||"";$("pd").value=p.desc||"";$("pkTitle").textContent="Edit package";$("pc").style.display="inline";window.scrollTo({top:0,behavior:"smooth"});}
+$("pc").onclick=pkReset;
+$("ps").onclick=async()=>{if(busy)return;busy=true;$("ps").disabled=true;
+ try{await call("savePackage",{payload:{row:pkRow,name:$("pn").value.trim(),price:+$("pp").value,per:$("pq").value==="Yes",desc:$("pd").value.trim(),duration:$("pdu").value.trim()}});toast("Package saved");pkReset();loadPkg();}catch(e){fail(e)}
+ busy=false;$("ps").disabled=false;};
+async function delPkg(i){const p=PACKAGES[i];if(!confirm("Remove "+p.name+"? Past bookings keep their package name."))return;
+ try{await call("deletePackage",{payload:{row:p.row}});toast("Package removed");loadPkg();}catch(e){fail(e)}}
+const rrow=(x,l,v,y,W)=>{x.textAlign="left";x.font="500 22px system-ui,sans-serif";x.fillStyle="#6b6246";x.fillText(l,60,y);x.textAlign="right";x.font="700 24px system-ui,sans-serif";x.fillStyle="#1a1608";x.fillText(v,W-60,y);};
+const dash=(x,y,W)=>{x.setLineDash([8,8]);x.strokeStyle="#cdbf95";x.lineWidth=2;x.beginPath();x.moveTo(60,y);x.lineTo(W-60,y);x.stroke();x.setLineDash([]);};
+async function makeReceipt(b){
+ const logo=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src="logo.png";}),W=800,c=document.createElement("canvas");c.width=W;const pk=PACKAGES.find(p=>p.name===b.pkg),inc=pk&&pk.desc?pk.desc.split(";").map(t=>t.trim()).filter(Boolean).slice(0,8):[],H=1120+inc.length*34+(pk&&pk.duration?34:0);c.height=H;const x=c.getContext("2d");
+ x.fillStyle="#fff";x.fillRect(0,0,W,H);x.fillStyle="#1d1808";x.fillRect(0,0,W,210);
+ x.fillStyle="#fff";x.beginPath();x.roundRect(W/2-52,22,104,104,22);x.fill();x.drawImage(logo,W/2-46,28,92,92);
+ x.textAlign="center";x.fillStyle="#fff";x.font="700 34px Georgia,serif";x.fillText((CFG.businessName||"Lnkz Studios").toUpperCase(),W/2,170);x.fillStyle="#e2bb5a";x.font="600 20px system-ui,sans-serif";x.fillText("Payment Receipt",W/2,198);
+ const d=new Date(b.date+"T00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});let y=280;
+ [["Receipt No.",b.no],["Date",d],["Client",b.name],["Phone",b.phone],["Payment method",b.method]].forEach(q=>{rrow(x,q[0],q[1],y,W);y+=54;});
+ y+=6;dash(x,y,W);y+=48;x.fillStyle="#6b6246";x.font="700 18px system-ui,sans-serif";x.textAlign="left";x.fillText("PACKAGE",60,y);x.textAlign="center";x.fillText("QTY",560,y);x.textAlign="right";x.fillText("AMOUNT",W-60,y);
+ y+=48;x.fillStyle="#1a1608";x.font="600 23px system-ui,sans-serif";x.textAlign="left";let t=b.pkg;while(x.measureText(t).width>400&&t.length>3)t=t.slice(0,-2);if(t!==b.pkg)t+="...";x.fillText(t,60,y);
+ x.textAlign="center";x.fillText(String(b.qty),560,y);x.textAlign="right";x.fillText(money(b.amount),W-60,y);
+ x.textAlign="left";x.fillStyle="#6b6246";x.font="500 19px system-ui,sans-serif";if(pk&&pk.duration){y+=34;x.fillText("Duration: "+pk.duration,60,y);}inc.forEach(t=>{y+=34;x.fillText("\u2022 "+t,60,y);});x.fillStyle="#1a1608";
+ y+=40;dash(x,y,W);y+=56;rrow(x,"Total",money(b.amount),y,W);y+=54;rrow(x,"Amount paid",money(b.paid),y,W);y+=54;
+ const bal=b.amount-b.paid;rrow(x,"Balance due",money(bal),y,W);if(bal>0){x.fillStyle="#b4392d";x.font="700 24px system-ui,sans-serif";x.textAlign="right";x.fillText(money(bal),W-60,y);}
+ y+=70;const col={Paid:"#1c8a4e",Partial:"#b97a0a",Pending:"#b4392d"}[b.status]||"#555";x.fillStyle=col;x.beginPath();x.roundRect(W/2-100,y-34,200,56,28);x.fill();
+ x.fillStyle="#fff";x.textAlign="center";x.font="700 24px system-ui,sans-serif";x.fillText(b.status.toUpperCase(),W/2,y+4);
+ y+=100;x.fillStyle="#1a1608";x.font="italic 22px Georgia,serif";x.fillText("Thank you for choosing "+(CFG.businessName||"Lnkz Studios")+".",W/2,y);
+ y+=44;x.fillStyle="#6b6246";x.font="500 20px system-ui,sans-serif";x.fillText("Phone: "+(CFG.phone||"")+"   |   WhatsApp: "+(CFG.whatsapp||""),W/2,y);
+ return c;}
+async function saveCopy(no,blob){
+ const data=await new Promise(ok=>{const f=new FileReader();f.onload=()=>ok(f.result);f.readAsDataURL(blob);});
+ const j=await(await fetch(WEB_APP_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"storeReceipt",token,no,image:data})})).json();
+ if(j.error==="auth"){logout("Your session expired. Please log in again.");throw new Error("auth");}
+ if(j.error)throw new Error(j.error);return j.url;}
+async function openReceipt(no){const b=bookings.find(z=>z.no===no);if(!b)return;
+ $("rcpt").classList.add("on");$("rtitle").textContent=b.name+" · "+no;$("rbody").innerHTML='<p class="sub">Preparing the receipt...</p>';
+ try{const c=await makeReceipt(b),blob=await new Promise(ok=>c.toBlob(ok,"image/png")),file=new File([blob],"Receipt-"+no+".png",{type:"image/png"}),url=URL.createObjectURL(blob);
+  let ph=b.phone.replace(/\D/g,"");if(ph[0]==="0")ph="233"+ph.slice(1);
+  const msg=`Hi ${b.name}, here is your ${CFG.businessName||"Lnkz Studios"} receipt (${no}).\nTotal ${money(b.amount)} | Paid ${money(b.paid)} | Balance ${money(b.amount-b.paid)}.\nThank you for choosing ${CFG.businessName||"Lnkz Studios"}!`;
+  $("rbody").innerHTML=`<img src="${url}" alt="Receipt" style="width:100%;border-radius:12px;border:2px solid var(--line)"><button class="wa" id="rwa" style="width:100%;font:inherit;font-weight:700;cursor:pointer">Send on WhatsApp</button><p style="margin:14px 0 0"><a class="lnk" href="${url}" download="Receipt-${no}.png">Download image</a></p>`;
+  $("rwa").onclick=async()=>{if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text:msg});}catch(e){}}
+   else{window.open("https://wa.me/"+ph+"?text="+encodeURIComponent(msg+"\n(Receipt image attached separately.)"),"_blank");}};
+ 
+  const note=document.createElement("p");note.className="sub";note.style.margin="12px 0 0";note.textContent="Saving a copy to Drive...";$("rbody").appendChild(note);
+  saveCopy(no,blob).then(u=>{note.textContent="Copy saved to Drive.";if(u&&document.body.classList.contains("isM")){const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";a.className="lnk";a.textContent=" Open";note.appendChild(a);}}).catch(e=>{if(e.message!=="auth")note.textContent="Could not save a copy to Drive. The receipt above still works.";});
+ }catch(e){$("rbody").innerHTML='<p class="err">Could not make the receipt. Try again.</p>';}}
+$("rclose").onclick=()=>$("rcpt").classList.remove("on");
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+let deferred=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;$("inst").style.display="flex";});
+$("inst").onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;$("inst").style.display="none";};
+function renderEdit(){const q=$("q").value.toLowerCase();
+ const rows=bookings.map((b,i)=>({b,i})).filter(({b})=>(b.name+b.no).toLowerCase().includes(q)).reverse();
+ $("editList").innerHTML=rows.length?`<table><tr><th>Receipt</th><th>Client</th><th>Package</th><th>Booked by</th><th class="r">Balance</th><th></th></tr>${rows.map(({b,i})=>`<tr><td>${b.no}</td><td>${esc(b.name)}</td><td>${esc(b.pkg)}</td><td>${esc(b.by||"")}</td><td class="r">${b.status==="Void"?"-":money(b.amount-b.paid)}</td><td class="r">${b.status==="Void"?"Voided":`<button class="lnk" onclick="load(${i})">Edit</button> · <button class="lnk" onclick="openReceipt('${b.no}')">Receipt</button>${document.body.classList.contains("isM")?` · <button class="lnk" onclick="voidBk('${b.no}')">Void</button>`:""}`}</td></tr>`).join("")}</table>`:`<div class="empty">No booking matches that search. Try a different name or receipt number.</div>`;}
+$("q").oninput=renderEdit;
+window.load=i=>{const b=bookings[i];if(b.status==="Void")return toast("This booking is voided.");editing=i;show("new");$("title").textContent="Edit booking";$("sub").textContent=b.no+" · "+b.name;
+ $("name").value=b.name;$("phone").value=b.phone;
+ const ix=PACKAGES.findIndex(p=>p.name===b.pkg);$("pkg").value=ix<0?"custom":ix;$("cname").value=ix<0?b.pkg:"";if(ix<0)$("amount").value=b.amount;
+ $("qty").value=b.qty;$("date").value=b.date;$("method").value=b.method;$("notes").value=b.notes;$("paid").value=b.paid;status=b.status;
+ document.querySelectorAll("#seg button").forEach(x=>x.classList.toggle("on",x.dataset.s===status));calc();$("save").textContent="Update booking";};
+
+function renderDaily(){const t=bookings.filter(b=>b.date===todayISO);
+ $("sCount").textContent=t.length;$("sPaid").textContent=money(t.reduce((s,b)=>s+b.paid,0));$("sBal").textContent=money(t.reduce((s,b)=>s+b.amount-b.paid,0));
+ $("dailyList").innerHTML=t.length?`<table><tr><th>Receipt</th><th>Client</th><th>Package</th><th class="r">Amount</th><th class="r">Paid</th><th>Status</th><th>Booked by</th><th></th></tr>${t.map(b=>`<tr><td>${b.no}</td><td>${esc(b.name)}</td><td>${esc(b.pkg)}${PACKAGES.some(p=>p.name===b.pkg&&p.per)?" ×"+b.qty:""}</td><td class="r">${money(b.amount)}</td><td class="r">${money(b.paid)}</td><td><span class="tag ${b.status}">${b.status}</span></td><td>${esc(b.by||"")}</td><td class="r">${b.status==="Void"?"":`<button class="lnk" onclick="openReceipt('${b.no}')">Receipt</button>`}</td></tr>`).join("")}</table>`:`<div class="empty">No bookings yet today. Add one from New booking.</div>`;}
+</script>
+</body>
+</html>
+";
 const $=id=>document.getElementById(id),iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10),money=n=>"GHS "+Number(n).toLocaleString("en",{minimumFractionDigits:2,maximumFractionDigits:2});
 let PACKAGES=[],bookings=[],status="Paid",editing=null,token="",busy=false;
 const todayISO=iso(new Date());
